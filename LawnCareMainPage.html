@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenLine Lawn Care</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      color: #333;
+    }
+    header {
+      background-color: #2e7d32;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h1, h2 {
+      color: #2e7d32;
+    }
+    .services, .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .card {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      flex: 1 1 300px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      background-color: #1b5e20;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      margin: 5px 0 15px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    button {
+      background-color: #2e7d32;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #1b5e20;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>GreenLine Lawn Care</h1>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Lawn Mowing</h3>
+      <p>Regular and precise lawn mowing to keep your yard looking perfect.</p>
+    </div>
+    <div class="card">
+      <h3>Yard Maintenance</h3>
+      <p>We handle trimming, edging, and keeping your garden tidy year-round.</p>
+    </div>
+    <div class="card">
+      <h3>Seasonal Care</h3>
+      <p>Fertilizing, aerating, and seasonal cleanup to keep your lawn healthy.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact">
+    <div class="card">
+      <p>Phone: (555) 123-4567</p>
+      <p>Email: info@greenlinelawn.com</p>
+      <p>Address: 123 Grass St, YourCity, USA</p>
+    </div>
+    <div class="card">
+      <form>
+        <label>Name:</label>
+        <input type="text" placeholder="Your Name" required>
+        <label>Email:</label>
+        <input type="email" placeholder="Your Email" required>
+        <label>Message:</label>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 GreenLine Lawn Care. All rights reserved.
+</footer>
+
+</body>
+</html>
